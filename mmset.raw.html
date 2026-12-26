@@ -1,0 +1,130 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+   "https://www.w3.org/TR/html4/loose.dtd">
+<!-- The file mmset.html is generated from mmset.raw.html -
+  see the regen-from-raw script for details -->
+<HTML LANG="EN-US">
+
+<!-- To convert mmset.raw.html to mmset.html, use the metamath.exe command:
+  markup mmset.raw.html mmset.html /alt_html /symbols /css /labels
+-->
+
+<HEAD>
+
+<!-- improve mobile display -->
+<META NAME="viewport" CONTENT="width=device-width, initial-scale=1.0">
+
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+<TITLE>Proof Explorer - Home Page - Curried Math</TITLE>
+<LINK REL="shortcut icon" HREF="favicon.ico" TYPE="image/x-icon">
+
+<STYLE TYPE="text/css">
+<!--
+/* Math symbol image will be shifted down 4 pixels to align with normal
+  text for compatibility with various browsers.  The old ALIGN=TOP for
+  math symbol images did not align in all browsers and should be deleted.
+  All other images must override this shift with STYLE="margin-bottom:0px".
+  (2-Oct-2015 nm) */
+img { margin-bottom: -4px }
+-->
+</STYLE>
+
+</HEAD>
+
+<BODY BGCOLOR="#FFFFFF" STYLE="padding: 0px 8px">
+
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 WIDTH="100%">
+  <TR>
+    <TD ALIGN=LEFT VALIGN=TOP><!--A HREF="../index.html"><IMG SRC="mm.gif"
+      BORDER=0
+      ALT="Metamath Home"
+      TITLE="Metamath Home"
+      HEIGHT=32 WIDTH=32 ALIGN=TOP STYLE="margin-bottom:0px"></A-->
+    </TD>
+    <TD ALIGN=CENTER VALIGN=TOP><FONT SIZE="+3"
+      COLOR="#006633"><B>Curried Math Proof Explorer Home Page</B></FONT>
+    </TD>
+
+    <TD NOWRAP ALIGN=RIGHT VALIGN=TOP><FONT SIZE=-2
+      FACE=sans-serif> <A HREF="e-app.html">First &gt;</A><BR><A
+      HREF="grothprim.html">Last &gt;</A></FONT>
+    </TD>
+  </TR>
+
+  <TR>
+    <TD COLSPAN=3 ALIGN=LEFT VALIGN=TOP><FONT SIZE=-2
+      FACE=sans-serif>
+      <A HREF="../mm.html">Mirrors</A>&nbsp; &gt;
+        &nbsp;<A HREF="../index.html">Home</A>&nbsp; &gt;
+      &nbsp;MPE Home&nbsp; &gt;
+      &nbsp;<A HREF="mmtheorems.html">Th. List</A>&nbsp; &gt;
+      &nbsp;<A HREF="mmrecent.html">Recent</A>
+      </FONT>
+    </TD>
+  </TR>
+</TABLE>
+
+
+<HR SIZE=1 NOSHADE>
+
+<CENTER><B><FONT COLOR=#063>Conventions</FONT></B></CENTER>
+
+<P><B><FONT COLOR=#063>Curried form</FONT></B>&nbsp;&nbsp;&nbsp;A function
+that would take several arguments is regarded as a function taking one
+argument and returning a function that takes the remaining ones. So
+there is no primitive notion of a function of two or more arguments:
+there are only functions of one argument, some of which return
+functions.</P>
+
+<P>For example, suppose `f` is intended to take two arguments. Then
+`f` itself takes one argument: applied to `x` it yields `f ( x )`,
+which is still waiting for its second argument.  Applying that to `y`
+gives `f ( x ) ( y )`, the result of supplying both. Read from left to
+right, each application consumes one argument and leaves a function
+expecting the rest; with three arguments the same reading gives `f ( x
+) ( y ) ( z )`.</P>
+
+<P>Note that `f ( x )` is an expression like any other, so it may be
+passed as an argument or applied further. Partial application
+therefore needs no extra syntax. We treat operators as functions
+too. A binary operator is a function taking two arguments. For
+example, `var-P -> var-Q` is written as `-> ( var-P ) ( var-Q )`</P>
+
+<P><B><FONT COLOR=#063>Label Prefix</FONT></B>&nbsp;&nbsp;&nbsp; Metamath
+does not separate a theorem from its proof: a <CODE>$p</CODE>
+statement carries the assertion and the proof together.</P>
+
+<P>We separate them by convention. Every actual proof is placed in a
+statement whose label begins with <CODE>prf-</CODE>.  A theorem is
+a <CODE>$p</CODE> statement whose proof consists of exactly one step:
+a reference to the corresponding <CODE>prf-</CODE> statement. No other
+steps are allowed in a theorem.</P>
+
+
+<HR NOSHADE SIZE=1>
+
+<TABLE BORDER=0 WIDTH="100%">
+<TR>
+<TD ALIGN=LEFT VALIGN=TOP WIDTH="25%"><FONT SIZE=-2 FACE=sans-serif>
+&nbsp;</FONT></TD>
+
+<TD NOWRAP ALIGN=CENTER>
+<!--I><FONT SIZE=-1>This page was last updated on 19-Jan-2026.</FONT></I>
+<BR-->
+<FONT FACE="ARIAL" SIZE=-2><!--Your comments are welcome: Norman Megill
+<A HREF="../email.html"><IMG BORDER=0 SRC="_nmemail.gif"
+ALT="nm at alum dot mit dot edu"
+TITLE="nm at alum dot mit dot edu"
+WIDTH=90 HEIGHT=13 STYLE="margin-bottom:-3px"></A>
+<BR-->
+
+Copyright terms:
+<A HREF="../copyright.html#pd">Public domain</A></FONT></TD>
+
+<TD ALIGN=RIGHT VALIGN=BOTTOM WIDTH="25%">
+</TD>
+</TR>
+</TABLE>
+
+
+</BODY>
+</HTML>

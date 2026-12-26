@@ -1,0 +1,37 @@
+name: GitHub Pages
+
+on:
+  push:
+    branches:
+    - main
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+    - run: |
+        sudo apt-get -y --no-install-recommends install metamath
+    - uses: actions/checkout@v4
+    - run: |
+        mkdir html
+        cd html
+        metamath 'read "../curry.mm"' 'write theorem_list /alt_html /show_lemmas /no_versioning' 'show statement * /alt_html /no_versioning' 'exit'
+        metamath 'read "../curry.mm"' 'markup "../mmset.raw.html" mmset.html /alt_html /symbols /css /labels' 'exit'
+
+    - name: Setup Pages
+      uses: actions/configure-pages@v4
+
+    - name: Upload artifact
+      uses: actions/upload-pages-artifact@v3
+      with:
+        path: 'html'
+    - name: Deploy to GitHub Pages
+      uses: actions/deploy-pages@v4
